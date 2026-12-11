@@ -1,0 +1,628 @@
+<!-- GREENBUILD (EDUKASI KONSTRUKSI BERKELANJUTAN) - WORDPRESS CUSTOM HTML (TEMA HIJAU SEGAR) -->
+<div id="greenbuild-green-wrapper" class="bg-emerald-50/40 text-slate-900 font-sans antialiased flex flex-col min-h-screen selection:bg-emerald-600 selection:text-white">
+  <!-- Tailwind CSS & Google Fonts -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+    #greenbuild-green-wrapper {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    #greenbuild-green-wrapper h1,
+    #greenbuild-green-wrapper h2,
+    #greenbuild-green-wrapper h3,
+    #greenbuild-green-wrapper .gb-display {
+      font-family: 'Space Grotesk', sans-serif;
+    }
+    .gb-green-stripe {
+      background: repeating-linear-gradient(
+        -45deg,
+        #34D399,
+        #34D399 12px,
+        #065F46 12px,
+        #065F46 24px
+      );
+    }
+    .gb-page-section {
+      animation: gbFadeIn 0.28s ease-out forwards;
+    }
+    @keyframes gbFadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+
+  <!-- Top Strip Hijau -->
+  <div class="bg-emerald-950 text-emerald-100 text-xs py-2 border-b border-emerald-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-2">
+      <div class="flex items-center gap-4">
+        <span class="inline-flex items-center gap-1.5 text-emerald-300 font-semibold">
+          <i class="fa-solid fa-leaf"></i> GreenBuild • Edukasi Konstruksi Berkelanjutan
+        </span>
+        <span class="hidden md:inline text-emerald-700">|</span>
+        <span class="hidden md:inline-flex items-center gap-1.5 text-emerald-200">
+          <i class="fa-solid fa-seedling text-emerald-400"></i> Konstruksi Hijau & Ramah Lingkungan
+        </span>
+      </div>
+      <div class="text-emerald-200 text-[11px]">
+        <span>Widya Maulidatul Halimah • NIM: 2511102443154 • Teknik Sipil A</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navbar Utama Hijau Tua & Zamrud -->
+  <header class="sticky top-0 z-40 bg-emerald-900 text-white shadow-lg border-b-4 border-emerald-400">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        <!-- Logo Brand GreenBuild -->
+        <a href="#home" onclick="gbGo('home'); return false;" class="flex items-center gap-3 group">
+          <div class="w-11 h-11 bg-emerald-400 text-emerald-950 rounded-xl flex items-center justify-center gb-display font-extrabold text-xl shadow-md group-hover:scale-105 transition-transform">
+            <i class="fa-solid fa-building-wheat"></i>
+          </div>
+          <div>
+            <div class="flex items-center gap-1">
+              <span class="gb-display font-bold text-xl sm:text-2xl tracking-tight text-white">Green</span>
+              <span class="gb-display font-bold text-xl sm:text-2xl tracking-tight text-emerald-300">Build</span>
+            </div>
+            <p class="text-[11px] text-emerald-200/80 tracking-wide uppercase font-medium -mt-1">Konstruksi Berkelanjutan</p>
+          </div>
+        </a>
+
+        <!-- Navigasi Desktop -->
+        <nav class="hidden lg:flex items-center gap-1">
+          <button onclick="gbGo('home')" data-gbnav="home" class="gb-nav-btn px-3.5 py-2.5 rounded-xl text-sm font-bold bg-emerald-400 text-emerald-950 transition-all">
+            <i class="fa-solid fa-house mr-1.5"></i>Home
+          </button>
+          <button onclick="gbGo('tentang')" data-gbnav="tentang" class="gb-nav-btn px-3.5 py-2.5 rounded-xl text-sm font-semibold text-emerald-50 hover:bg-emerald-800 hover:text-emerald-300 transition-all">
+            <i class="fa-solid fa-circle-info mr-1.5"></i>Tentang GreenBuild
+          </button>
+          <button onclick="gbGo('materi')" data-gbnav="materi" class="gb-nav-btn px-3.5 py-2.5 rounded-xl text-sm font-semibold text-emerald-50 hover:bg-emerald-800 hover:text-emerald-300 transition-all">
+            <i class="fa-solid fa-recycle mr-1.5"></i>Konstruksi Berkelanjutan
+          </button>
+          <button onclick="gbGo('artikel')" data-gbnav="artikel" class="gb-nav-btn px-3.5 py-2.5 rounded-xl text-sm font-semibold text-emerald-50 hover:bg-emerald-800 hover:text-emerald-300 transition-all">
+            <i class="fa-solid fa-newspaper mr-1.5"></i>Artikel / Informasi
+          </button>
+          <button onclick="gbGo('galeri')" data-gbnav="galeri" class="gb-nav-btn px-3.5 py-2.5 rounded-xl text-sm font-semibold text-emerald-50 hover:bg-emerald-800 hover:text-emerald-300 transition-all">
+            <i class="fa-solid fa-images mr-1.5"></i>Galeri
+          </button>
+          <button onclick="gbGo('kontak')" data-gbnav="kontak" class="gb-nav-btn px-3.5 py-2.5 rounded-xl text-sm font-semibold text-emerald-50 hover:bg-emerald-800 hover:text-emerald-300 transition-all">
+            <i class="fa-solid fa-envelope mr-1.5"></i>Kontak
+          </button>
+        </nav>
+
+        <!-- Tombol Cari & Hamburger Mobile -->
+        <div class="flex items-center gap-2.5">
+          <button onclick="gbGo('materi'); setTimeout(() => document.getElementById('gb-search-materi').focus(), 150);" class="hidden sm:inline-flex items-center gap-2 bg-emerald-400 hover:bg-emerald-300 text-emerald-950 font-extrabold text-sm px-4 py-2.5 rounded-xl shadow-md transition-all">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <span>Cari Topik</span>
+          </button>
+          <button onclick="gbToggleMobile()" class="lg:hidden p-2.5 rounded-xl bg-emerald-800 text-emerald-300 hover:bg-emerald-700" aria-label="Menu">
+            <i class="fa-solid fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigasi Mobile -->
+    <div id="gb-mobile-menu" class="hidden lg:hidden bg-emerald-900 border-t border-emerald-800 px-4 pt-3 pb-5 space-y-1.5">
+      <button onclick="gbGo('home'); gbToggleMobile();" class="w-full text-left px-4 py-3 rounded-xl text-sm font-bold bg-emerald-400 text-emerald-950 flex items-center gap-3">
+        <i class="fa-solid fa-house w-5"></i> Home
+      </button>
+      <button onclick="gbGo('tentang'); gbToggleMobile();" class="w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-emerald-50 hover:bg-emerald-800 flex items-center gap-3">
+        <i class="fa-solid fa-circle-info w-5 text-emerald-400"></i> Tentang GreenBuild
+      </button>
+      <button onclick="gbGo('materi'); gbToggleMobile();" class="w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-emerald-50 hover:bg-emerald-800 flex items-center gap-3">
+        <i class="fa-solid fa-recycle w-5 text-emerald-400"></i> Konstruksi Berkelanjutan
+      </button>
+      <button onclick="gbGo('artikel'); gbToggleMobile();" class="w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-emerald-50 hover:bg-emerald-800 flex items-center gap-3">
+        <i class="fa-solid fa-newspaper w-5 text-emerald-400"></i> Artikel / Informasi
+      </button>
+      <button onclick="gbGo('galeri'); gbToggleMobile();" class="w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-emerald-50 hover:bg-emerald-800 flex items-center gap-3">
+        <i class="fa-solid fa-images w-5 text-emerald-400"></i> Galeri
+      </button>
+      <button onclick="gbGo('kontak'); gbToggleMobile();" class="w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-emerald-50 hover:bg-emerald-800 flex items-center gap-3">
+        <i class="fa-solid fa-envelope w-5 text-emerald-400"></i> Kontak
+      </button>
+    </div>
+  </header>
+
+  <!-- KONTEN UTAMA -->
+  <main class="flex-grow">
+
+    <!-- 1. HOME -->
+    <section id="gb-page-home" class="gb-page-section">
+      <div class="relative bg-gradient-to-br from-emerald-950 via-emerald-900 to-teal-900 text-white overflow-hidden">
+        <div class="absolute inset-0 z-0">
+          <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=1920&q=80" alt="Konstruksi Hijau" class="w-full h-full object-cover opacity-20">
+          <div class="absolute inset-0 bg-gradient-to-r from-emerald-950 via-emerald-900/90 to-teal-950/75"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+          <div class="grid lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-7 space-y-6">
+              <div class="inline-flex items-center gap-2 bg-emerald-400/15 border border-emerald-400/40 text-emerald-300 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold">
+                <i class="fa-solid fa-earth-asia text-emerald-400"></i>
+                <span>GREENBUILD • EDUKASI KONSTRUKSI BERKELANJUTAN</span>
+              </div>
+              <h1 class="gb-display text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+                Membangun Infrastruktur Modern yang <span class="text-emerald-300">Ramah Lingkungan</span>
+              </h1>
+              <p class="text-emerald-100/90 text-base sm:text-lg max-w-2xl leading-relaxed">
+                Media edukasi bagi mahasiswa Teknik Sipil, pelajar, dan masyarakat umum untuk memahami konsep konstruksi hijau, material ramah lingkungan, efisiensi energi, dan pengelolaan limbah proyek.
+              </p>
+              <div class="flex flex-wrap gap-4 pt-2">
+                <button onclick="gbGo('materi')" class="bg-emerald-400 hover:bg-emerald-300 text-emerald-950 font-extrabold px-6 py-4 rounded-xl shadow-lg transition-all flex items-center gap-2.5 text-sm sm:text-base">
+                  <i class="fa-solid fa-seedling"></i>
+                  <span>Pelajari Konstruksi Hijau</span>
+                </button>
+                <button onclick="gbGo('artikel')" class="bg-emerald-800/80 hover:bg-emerald-800 border border-emerald-600 text-white font-bold px-6 py-4 rounded-xl transition-all flex items-center gap-2.5 text-sm sm:text-base">
+                  <i class="fa-solid fa-newspaper text-emerald-300"></i>
+                  <span>Baca Artikel Terbaru</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5">
+              <div class="bg-emerald-950/85 backdrop-blur-md border-2 border-emerald-700/80 rounded-2xl p-6 shadow-2xl">
+                <div class="h-2.5 w-full gb-green-stripe rounded-full mb-5"></div>
+                <div class="flex items-center justify-between mb-4">
+                  <span class="text-xs font-bold uppercase tracking-wider text-emerald-300">Topik Utama Pembelajaran</span>
+                  <span class="bg-emerald-400/20 text-emerald-200 border border-emerald-400/30 text-xs font-bold px-2.5 py-1 rounded-full">4 Pilar Utama</span>
+                </div>
+                <h3 class="gb-display text-xl font-bold text-white mb-4">Konstruksi Berkelanjutan</h3>
+                <div class="space-y-3">
+                  <button onclick="gbOpenSubtopic('Konsep Konstruksi Hijau')" class="w-full text-left flex items-center justify-between bg-emerald-900/70 hover:bg-emerald-800 p-3.5 rounded-xl border border-emerald-700/70 transition-colors">
+                    <span class="text-sm font-bold text-white"><i class="fa-solid fa-city text-emerald-300 mr-2.5"></i>Konsep Konstruksi Hijau</span>
+                    <i class="fa-solid fa-chevron-right text-xs text-emerald-300"></i>
+                  </button>
+                  <button onclick="gbOpenSubtopic('Material Ramah Lingkungan')" class="w-full text-left flex items-center justify-between bg-emerald-900/70 hover:bg-emerald-800 p-3.5 rounded-xl border border-emerald-700/70 transition-colors">
+                    <span class="text-sm font-bold text-white"><i class="fa-solid fa-cubes text-emerald-300 mr-2.5"></i>Material Ramah Lingkungan</span>
+                    <i class="fa-solid fa-chevron-right text-xs text-emerald-300"></i>
+                  </button>
+                  <button onclick="gbOpenSubtopic('Efisiensi Energi & Sumber Daya')" class="w-full text-left flex items-center justify-between bg-emerald-900/70 hover:bg-emerald-800 p-3.5 rounded-xl border border-emerald-700/70 transition-colors">
+                    <span class="text-sm font-bold text-white"><i class="fa-solid fa-solar-panel text-emerald-300 mr-2.5"></i>Efisiensi Energi & Sumber Daya</span>
+                    <i class="fa-solid fa-chevron-right text-xs text-emerald-300"></i>
+                  </button>
+                  <button onclick="gbOpenSubtopic('Pengelolaan Limbah Konstruksi')" class="w-full text-left flex items-center justify-between bg-emerald-900/70 hover:bg-emerald-800 p-3.5 rounded-xl border border-emerald-700/70 transition-colors">
+                    <span class="text-sm font-bold text-white"><i class="fa-solid fa-recycle text-emerald-300 mr-2.5"></i>Pengelolaan Limbah Konstruksi</span>
+                    <i class="fa-solid fa-chevron-right text-xs text-emerald-300"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Artikel Terbaru di Home -->
+      <div class="py-16 bg-white border-b border-emerald-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-10 gap-4">
+            <div>
+              <span class="text-xs font-extrabold uppercase tracking-widest text-emerald-800 bg-emerald-100 px-3 py-1 rounded-full">Artikel Terbaru</span>
+              <h2 class="gb-display text-2xl sm:text-3xl font-extrabold text-emerald-950 mt-3">Wawasan & Penerapan Konstruksi Berkelanjutan</h2>
+            </div>
+            <button onclick="gbGo('artikel')" class="inline-flex items-center gap-2 text-sm font-bold text-emerald-700 hover:text-emerald-900 transition-colors">
+              <span>Lihat Semua Artikel</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+          <div id="gb-home-articles" class="grid md:grid-cols-3 gap-8"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. TENTANG GREENBUILD -->
+    <section id="gb-page-tentang" class="gb-page-section hidden py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <div class="bg-emerald-900 text-white rounded-3xl p-8 sm:p-10 relative overflow-hidden">
+          <div class="h-2 w-full gb-green-stripe absolute top-0 left-0"></div>
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-300">Profil & Latar Belakang</span>
+          <h1 class="gb-display text-3xl sm:text-4xl font-extrabold mt-2">Tentang GreenBuild</h1>
+          <p class="text-emerald-100/90 text-sm sm:text-base mt-3 max-w-3xl leading-relaxed">
+            GreenBuild Edukasi Konstruksi Berkelanjutan adalah platform informasi yang membahas penerapan prinsip ramah lingkungan dalam dunia Teknik Sipil dengan penyajian sederhana agar mudah dipahami siapa saja.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="bg-white border border-emerald-200/80 rounded-2xl p-7 shadow-sm">
+            <div class="w-12 h-12 rounded-xl bg-emerald-600 text-white flex items-center justify-center text-xl mb-4">
+              <i class="fa-solid fa-bullseye"></i>
+            </div>
+            <h2 class="gb-display text-xl font-bold text-emerald-950 mb-3">Tujuan Website</h2>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Menyediakan edukasi mudah dipahami mengenai konstruksi hijau, material ramah lingkungan, efisiensi energi dan sumber daya, pengelolaan limbah, serta teknologi berkelanjutan.
+            </p>
+          </div>
+
+          <div class="bg-white border border-emerald-200/80 rounded-2xl p-7 shadow-sm">
+            <div class="w-12 h-12 rounded-xl bg-emerald-600 text-white flex items-center justify-center text-xl mb-4">
+              <i class="fa-solid fa-earth-americas"></i>
+            </div>
+            <h2 class="gb-display text-xl font-bold text-emerald-950 mb-3">Manfaat Konstruksi Hijau</h2>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Mengurangi jejak karbon proyek konstruksi, menghemat penggunaan air dan listrik bangunan jangka panjang, serta menekan pencemaran limbah material di lapangan.
+            </p>
+          </div>
+
+          <div class="bg-white border border-emerald-200/80 rounded-2xl p-7 shadow-sm">
+            <div class="w-12 h-12 rounded-xl bg-emerald-600 text-white flex items-center justify-center text-xl mb-4">
+              <i class="fa-solid fa-id-card"></i>
+            </div>
+            <h2 class="gb-display text-xl font-bold text-emerald-950 mb-3">Informasi Pembuat</h2>
+            <ul class="space-y-2 text-sm text-slate-600">
+              <li><strong class="text-emerald-950">Nama:</strong> Widya Maulidatul Halimah</li>
+              <li><strong class="text-emerald-950">NIM:</strong> 2511102443154</li>
+              <li><strong class="text-emerald-950">Prodi/Kelas:</strong> Teknik Sipil / A</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. KONSTRUKSI BERKELANJUTAN -->
+    <section id="gb-page-materi" class="gb-page-section hidden py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-emerald-900 text-white rounded-3xl p-8 sm:p-10 mb-8 relative overflow-hidden">
+          <div class="h-2 w-full gb-green-stripe absolute top-0 left-0"></div>
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-300">Materi Edukasi Utama</span>
+          <h1 class="gb-display text-3xl sm:text-4xl font-extrabold mt-2">Konstruksi Berkelanjutan</h1>
+          <p class="text-emerald-100/90 text-sm sm:text-base mt-2">Pilih subtopik pembelajaran di bawah atau cari kata kunci materi yang ingin dipelajari.</p>
+        </div>
+
+        <div class="bg-white p-4 sm:p-5 rounded-2xl shadow-sm border border-emerald-200/80 mb-8 flex flex-col lg:flex-row justify-between items-stretch lg:items-center gap-4">
+          <div class="flex flex-wrap gap-2">
+            <button onclick="gbFilterMateri('Semua')" data-gbcat="Semua" class="gb-mcat-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-emerald-600 text-white">Semua Topik</button>
+            <button onclick="gbFilterMateri('Konsep Konstruksi Hijau')" data-gbcat="Konsep Konstruksi Hijau" class="gb-mcat-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-emerald-50 text-emerald-900 hover:bg-emerald-100">Konsep Konstruksi Hijau</button>
+            <button onclick="gbFilterMateri('Material Ramah Lingkungan')" data-gbcat="Material Ramah Lingkungan" class="gb-mcat-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-emerald-50 text-emerald-900 hover:bg-emerald-100">Material Ramah Lingkungan</button>
+            <button onclick="gbFilterMateri('Efisiensi Energi & Sumber Daya')" data-gbcat="Efisiensi Energi & Sumber Daya" class="gb-mcat-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-emerald-50 text-emerald-900 hover:bg-emerald-100">Efisiensi Energi & Sumber Daya</button>
+            <button onclick="gbFilterMateri('Pengelolaan Limbah Konstruksi')" data-gbcat="Pengelolaan Limbah Konstruksi" class="gb-mcat-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-emerald-50 text-emerald-900 hover:bg-emerald-100">Pengelolaan Limbah Konstruksi</button>
+          </div>
+          <div class="relative w-full lg:w-72">
+            <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-emerald-600 text-sm"></i>
+            <input type="text" id="gb-search-materi" onkeyup="gbRenderMateri()" placeholder="Cari material, energi, limbah..." class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-emerald-200 text-sm focus:outline-none focus:border-emerald-500">
+          </div>
+        </div>
+
+        <div id="gb-materi-grid" class="grid md:grid-cols-2 gap-8"></div>
+      </div>
+    </section>
+
+    <!-- 4. ARTIKEL / INFORMASI -->
+    <section id="gb-page-artikel" class="gb-page-section hidden py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-emerald-900 text-white rounded-3xl p-8 sm:p-10 mb-8 relative overflow-hidden">
+          <div class="h-2 w-full gb-green-stripe absolute top-0 left-0"></div>
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-300">Artikel & Infografis Edukasi</span>
+          <h1 class="gb-display text-3xl sm:text-4xl font-extrabold mt-2">Artikel / Informasi GreenBuild</h1>
+          <p class="text-emerald-100/90 text-sm sm:text-base mt-2">Pembahasan terbaru seputar Material, Teknologi Konstruksi, dan Lingkungan.</p>
+        </div>
+
+        <div class="flex flex-wrap gap-2 mb-8">
+          <button onclick="gbFilterArtikel('Semua')" data-gbartcat="Semua" class="gb-acat-btn px-4 py-2 rounded-xl text-sm font-bold bg-emerald-600 text-white">Semua Kategori</button>
+          <button onclick="gbFilterArtikel('Material')" data-gbartcat="Material" class="gb-acat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-white border border-emerald-200 text-emerald-900 hover:bg-emerald-50">Material</button>
+          <button onclick="gbFilterArtikel('Teknologi')" data-gbartcat="Teknologi" class="gb-acat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-white border border-emerald-200 text-emerald-900 hover:bg-emerald-50">Teknologi</button>
+          <button onclick="gbFilterArtikel('Lingkungan')" data-gbartcat="Lingkungan" class="gb-acat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-white border border-emerald-200 text-emerald-900 hover:bg-emerald-50">Lingkungan</button>
+        </div>
+
+        <div id="gb-artikel-grid" class="grid md:grid-cols-3 gap-8"></div>
+      </div>
+    </section>
+
+    <!-- 5. GALERI -->
+    <section id="gb-page-galeri" class="gb-page-section hidden py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-emerald-900 text-white rounded-3xl p-8 sm:p-10 mb-10 relative overflow-hidden">
+          <div class="h-2 w-full gb-green-stripe absolute top-0 left-0"></div>
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-300">Dokumentasi Visual</span>
+          <h1 class="gb-display text-3xl sm:text-4xl font-extrabold mt-2">Galeri Konstruksi Hijau</h1>
+          <p class="text-emerald-100/90 text-sm sm:text-base mt-2">Contoh visual green building, material ramah lingkungan, teknologi konstruksi, dan pengelolaan limbah.</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="bg-white rounded-2xl overflow-hidden border border-emerald-200/80 shadow-sm hover:border-emerald-500 transition-all">
+            <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=600&q=80" alt="Green Building" class="w-full h-48 object-cover">
+            <div class="p-5">
+              <span class="text-[11px] font-bold uppercase text-emerald-800 bg-emerald-100 px-2.5 py-0.5 rounded-full">Green Building</span>
+              <h3 class="font-bold text-base text-emerald-950 mt-2">Bangunan Hemat Energi & Vegetasi Vertikal</h3>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl overflow-hidden border border-emerald-200/80 shadow-sm hover:border-emerald-500 transition-all">
+            <img src="https://images.unsplash.com/photo-1590069261209-f8e9b8642343?auto=format&fit=crop&w=600&q=80" alt="Material Ramah Lingkungan" class="w-full h-48 object-cover">
+            <div class="p-5">
+              <span class="text-[11px] font-bold uppercase text-emerald-800 bg-emerald-100 px-2.5 py-0.5 rounded-full">Material</span>
+              <h3 class="font-bold text-base text-emerald-950 mt-2">Pemanfaatan Material Alami & Daur Ulang</h3>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl overflow-hidden border border-emerald-200/80 shadow-sm hover:border-emerald-500 transition-all">
+            <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=600&q=80" alt="Teknologi Energi" class="w-full h-48 object-cover">
+            <div class="p-5">
+              <span class="text-[11px] font-bold uppercase text-emerald-800 bg-emerald-100 px-2.5 py-0.5 rounded-full">Teknologi</span>
+              <h3 class="font-bold text-base text-emerald-950 mt-2">Integrasi Panel Surya pada Atap Gedung</h3>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl overflow-hidden border border-emerald-200/80 shadow-sm hover:border-emerald-500 transition-all">
+            <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=600&q=80" alt="Pengelolaan Limbah" class="w-full h-48 object-cover">
+            <div class="p-5">
+              <span class="text-[11px] font-bold uppercase text-emerald-800 bg-emerald-100 px-2.5 py-0.5 rounded-full">Pengelolaan Limbah</span>
+              <h3 class="font-bold text-base text-emerald-950 mt-2">Pemilahan & Daur Ulang Sisa Material Proyek</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. KONTAK -->
+    <section id="gb-page-kontak" class="gb-page-section hidden py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-8">
+          <div class="lg:col-span-5 bg-emerald-900 text-white rounded-3xl p-8 space-y-6">
+            <div class="h-2 w-full gb-green-stripe rounded-full"></div>
+            <span class="text-xs font-bold uppercase tracking-wider text-emerald-300">Kontak Pengelola</span>
+            <h1 class="gb-display text-3xl font-extrabold">Hubungi GreenBuild</h1>
+            <p class="text-emerald-100/90 text-sm leading-relaxed">
+              Punya pertanyaan, diskusi seputar konstruksi berkelanjutan, atau saran konten edukasi? Hubungi kami melalui informasi di bawah atau formulir kontak.
+            </p>
+            <div class="space-y-4 text-sm">
+              <div class="flex items-center gap-3 bg-emerald-950/80 p-3.5 rounded-xl border border-emerald-700">
+                <i class="fa-solid fa-envelope text-emerald-300 text-lg"></i>
+                <span>greenbuild.edu@sipil.ac.id</span>
+              </div>
+              <div class="flex items-center gap-3 bg-emerald-950/80 p-3.5 rounded-xl border border-emerald-700">
+                <i class="fa-solid fa-user text-emerald-300 text-lg"></i>
+                <span>Widya Maulidatul Halimah (Teknik Sipil / A)</span>
+              </div>
+              <div class="flex items-center gap-4 pt-2 text-emerald-200">
+                <a href="#kontak" class="hover:text-emerald-400" aria-label="Instagram"><i class="fa-brands fa-instagram text-xl"></i></a>
+                <a href="#kontak" class="hover:text-emerald-400" aria-label="YouTube"><i class="fa-brands fa-youtube text-xl"></i></a>
+                <a href="#kontak" class="hover:text-emerald-400" aria-label="LinkedIn"><i class="fa-brands fa-linkedin text-xl"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 bg-white border border-emerald-200/80 rounded-3xl p-8 shadow-sm">
+            <h2 class="gb-display text-2xl font-bold text-emerald-950 mb-5">Formulir Kontak</h2>
+            <form onsubmit="gbSendMessage(event)" class="space-y-4">
+              <div>
+                <label class="block text-xs font-bold uppercase text-emerald-950 mb-1.5">Nama Lengkap</label>
+                <input type="text" required placeholder="Masukkan nama Anda" class="w-full px-4 py-3 rounded-xl border border-emerald-200 text-sm focus:outline-none focus:border-emerald-500">
+              </div>
+              <div>
+                <label class="block text-xs font-bold uppercase text-emerald-950 mb-1.5">Email</label>
+                <input type="email" required placeholder="nama@email.com" class="w-full px-4 py-3 rounded-xl border border-emerald-200 text-sm focus:outline-none focus:border-emerald-500">
+              </div>
+              <div>
+                <label class="block text-xs font-bold uppercase text-emerald-950 mb-1.5">Pesan / Pertanyaan</label>
+                <textarea rows="4" required placeholder="Tulis pesan atau pertanyaan mengenai konstruksi berkelanjutan..." class="w-full px-4 py-3 rounded-xl border border-emerald-200 text-sm focus:outline-none focus:border-emerald-500"></textarea>
+              </div>
+              <button type="submit" class="bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold px-6 py-3.5 rounded-xl shadow-md transition-all text-sm">
+                <i class="fa-solid fa-paper-plane mr-2"></i>Kirim Pesan
+              </button>
+              <p id="gb-contact-success" class="hidden text-emerald-700 font-semibold text-sm pt-2">
+                <i class="fa-solid fa-circle-check mr-1"></i> Pesan berhasil dikirim. Terima kasih telah menghubungi GreenBuild!
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Modal Baca Detail -->
+  <div id="gb-modal" onclick="if(event.target===this) gbCloseModal()" class="hidden fixed inset-0 z-50 bg-emerald-950/75 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl border-t-4 border-emerald-500 max-h-[85vh] overflow-y-auto relative">
+      <button onclick="gbCloseModal()" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-emerald-50 hover:bg-emerald-100 text-emerald-950 font-bold">✕</button>
+      <span id="gb-modal-badge" class="inline-block bg-emerald-100 text-emerald-800 text-xs font-extrabold px-3 py-1 rounded-full mb-3"></span>
+      <h3 id="gb-modal-title" class="gb-display text-2xl font-bold text-emerald-950 mb-4"></h3>
+      <div id="gb-modal-content" class="text-sm sm:text-base text-slate-700 space-y-3 leading-relaxed"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-emerald-950 text-emerald-200/80 py-8 border-t border-emerald-800 mt-auto">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs">
+      <div>
+        <strong class="text-white text-sm">GreenBuild</strong> — Edukasi Konstruksi Berkelanjutan • Widya Maulidatul Halimah.
+      </div>
+      <div class="flex flex-wrap gap-4">
+        <button onclick="gbGo('home')" class="hover:text-emerald-300">Home</button>
+        <button onclick="gbGo('tentang')" class="hover:text-emerald-300">Tentang</button>
+        <button onclick="gbGo('materi')" class="hover:text-emerald-300">Konstruksi Berkelanjutan</button>
+        <button onclick="gbGo('artikel')" class="hover:text-emerald-300">Artikel</button>
+        <button onclick="gbGo('galeri')" class="hover:text-emerald-300">Galeri</button>
+        <button onclick="gbGo('kontak')" class="hover:text-emerald-300">Kontak</button>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const gbMateriData = [
+      {
+        kategori: "Konsep Konstruksi Hijau",
+        judul: "Prinsip Dasar Bangunan Hijau (Green Building)",
+        ringkas: "Memahami bagaimana perencanaan, pelaksanaan, dan operasional bangunan dirancang untuk meminimalkan dampak negatif terhadap alam.",
+        isi: "<p><strong>Konstruksi Hijau</strong> adalah pendekatan pembangunan yang mempertimbangkan efisiensi sumber daya dan kelestarian lingkungan sepanjang siklus hidup bangunan—mulai dari desain, konstruksi, pemeliharaan, hingga pembongkaran.</p><p><strong>Fokus utama:</strong> Tata guna lahan tepat guna, konservasi air, efisiensi energi, dan kualitas udara dalam ruang yang sehat.</p>"
+      },
+      {
+        kategori: "Material Ramah Lingkungan",
+        judul: "Inovasi Material Konstruksi Rendah Emisi",
+        ringkas: "Mengenal beton geopolimer, pemanfaatan limbah industri (fly ash), bambu laminasi, dan baja daur ulang.",
+        isi: "<p>Pemilihan material sangat memengaruhi jejak karbon proyek sipil. Produksi semen konvensional menyumbang emisi CO₂ tinggi, sehingga insinyur mulai memanfaatkan <strong>material substitusi</strong> seperti <em>fly ash</em> (abu terbang), terak baja, serta agregat daur ulang dari bongkaran beton.</p>"
+      },
+      {
+        kategori: "Efisiensi Energi & Sumber Daya",
+        judul: "Desain Pasif, Pencahayaan Alami & Panen Air Hujan",
+        ringkas: "Strategi mengurangi konsumsi listrik dan air bersih melalui orientasi bangunan dan teknologi hemat sumber daya.",
+        isi: "<p>Efisiensi energi dapat dimulai sejak tahap desain struktur dan arsitektur melalui <strong>pencahayaan alami optimal</strong>, ventilasi silang untuk mengurangi beban pendingin ruangan (AC), panel surya atap, serta sistem <em>rainwater harvesting</em> (pemanenan air hujan) untuk penyiraman dan sanitasi.</p>"
+      },
+      {
+        kategori: "Pengelolaan Limbah Konstruksi",
+        judul: "Penerapan Prinsip 3R (Reduce, Reuse, Recycle) di Proyek",
+        ringkas: "Langkah praktis menekan sisa potongan besi, kayu bekisting, dan puing beton di lokasi proyek.",
+        isi: "<p>Limbah konstruksi menyumbang porsi besar timbulan sampah padat perkotaan. Melalui perencanaan volume material yang presisi (<strong>Reduce</strong>), penggunaan ulang bekisting modular (<strong>Reuse</strong>), serta penghancuran puing beton menjadi agregat jalan (<strong>Recycle</strong>), biaya proyek sekaligus dampak lingkungan dapat ditekan.</p>"
+      }
+    ];
+
+    const gbArtikelData = [
+      {
+        kategori: "Material",
+        judul: "Mengenal Beton Ramah Lingkungan dengan Campuran Fly Ash",
+        ringkas: "Bagaimana limbah pembakaran batu bara dimanfaatkan untuk meningkatkan kuat tekan beton sekaligus mengurangi penggunaan semen.",
+        img: "https://images.unsplash.com/photo-1590069261209-f8e9b8642343?auto=format&fit=crop&w=700&q=80",
+        isi: "<p><em>Fly ash</em> memiliki sifat pozzolan yang bereaksi dengan kalsium hidroksida pada semen membentuk senyawa pengikat tambahan, sehingga beton menjadi lebih padat, tahan sulfat, dan lebih ramah lingkungan.</p>"
+      },
+      {
+        kategori: "Teknologi",
+        judul: "Peran BIM (Building Information Modeling) dalam Konstruksi Hijau",
+        ringkas: "Simulasi pencahayaan, kebutuhan material akurat, dan pencegahan kesalahan kerja sebelum proyek dimulai.",
+        img: "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=700&q=80",
+        isi: "<p>Dengan teknologi pemodelan digital terintegrasi, tim Teknik Sipil dapat menghitung volume material secara presisi dan menganalisis konsumsi energi bangunan sejak tahap perencanaan awal.</p>"
+      },
+      {
+        kategori: "Lingkungan",
+        judul: "Mengapa Bangunan Berkelanjutan Penting bagi Kota Masa Depan?",
+        ringkas: "Menjaga keseimbangan antara pertumbuhan infrastruktur perkotaan dan daya dukung ekosistem sekitar.",
+        img: "https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=700&q=80",
+        isi: "<p>Pembangunan berkelanjutan memastikan kebutuhan infrastruktur generasi sekarang terpenuhi tanpa mengorbankan ketersediaan sumber daya dan kualitas lingkungan bagi generasi mendatang.</p>"
+      }
+    ];
+
+    let gbSelectedMateriCat = "Semua";
+    let gbSelectedArtCat = "Semua";
+
+    function gbGo(page) {
+      document.querySelectorAll("#greenbuild-green-wrapper .gb-page-section").forEach(el => el.classList.add("hidden"));
+      const target = document.getElementById("gb-page-" + page);
+      if (target) target.classList.remove("hidden");
+
+      document.querySelectorAll("#greenbuild-green-wrapper .gb-nav-btn").forEach(btn => {
+        const active = btn.getAttribute("data-gbnav") === page;
+        btn.className = active
+          ? "gb-nav-btn px-3.5 py-2.5 rounded-xl text-sm font-bold bg-emerald-400 text-emerald-950 transition-all"
+          : "gb-nav-btn px-3.5 py-2.5 rounded-xl text-sm font-semibold text-emerald-50 hover:bg-emerald-800 hover:text-emerald-300 transition-all";
+      });
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function gbToggleMobile() {
+      document.getElementById("gb-mobile-menu").classList.toggle("hidden");
+    }
+
+    function gbOpenSubtopic(cat) {
+      gbGo("materi");
+      gbFilterMateri(cat);
+    }
+
+    function gbFilterMateri(cat) {
+      gbSelectedMateriCat = cat;
+      document.querySelectorAll("#greenbuild-green-wrapper .gb-mcat-btn").forEach(btn => {
+        const isAct = btn.getAttribute("data-gbcat") === cat;
+        btn.className = isAct
+          ? "gb-mcat-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-emerald-600 text-white"
+          : "gb-mcat-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-emerald-50 text-emerald-900 hover:bg-emerald-100";
+      });
+      gbRenderMateri();
+    }
+
+    function gbRenderMateri() {
+      const q = (document.getElementById("gb-search-materi")?.value || "").toLowerCase().trim();
+      const list = gbMateriData.filter(item => {
+        const matchCat = gbSelectedMateriCat === "Semua" || item.kategori === gbSelectedMateriCat;
+        const matchQ = !q || item.judul.toLowerCase().includes(q) || item.ringkas.toLowerCase().includes(q) || item.kategori.toLowerCase().includes(q);
+        return matchCat && matchQ;
+      });
+
+      const grid = document.getElementById("gb-materi-grid");
+      grid.innerHTML = list.length ? list.map(item => `
+        <div class="bg-white border border-emerald-200/80 rounded-2xl p-6 shadow-sm hover:border-emerald-500 hover:shadow-lg transition-all flex flex-col justify-between">
+          <div>
+            <span class="inline-block bg-emerald-100 text-emerald-800 text-xs font-extrabold px-3 py-1 rounded-full mb-3">${item.kategori}</span>
+            <h3 class="gb-display text-xl font-bold text-emerald-950 mb-2">${item.judul}</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5">${item.ringkas}</p>
+          </div>
+          <button onclick='gbShowModal(${JSON.stringify(item.kategori)}, ${JSON.stringify(item.judul)}, ${JSON.stringify(item.isi)})' class="w-full py-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-600 text-white font-bold text-sm transition-colors">
+            Baca Materi <i class="fa-solid fa-arrow-right ml-1"></i>
+          </button>
+        </div>
+      `).join("") : `<p class="col-span-full text-center text-slate-500 py-8">Tidak ada materi yang cocok dengan kata kunci pencarian.</p>`;
+    }
+
+    function gbFilterArtikel(cat) {
+      gbSelectedArtCat = cat;
+      document.querySelectorAll("#greenbuild-green-wrapper .gb-acat-btn").forEach(btn => {
+        const isAct = btn.getAttribute("data-gbartcat") === cat;
+        btn.className = isAct
+          ? "gb-acat-btn px-4 py-2 rounded-xl text-sm font-bold bg-emerald-600 text-white"
+          : "gb-acat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-white border border-emerald-200 text-emerald-900 hover:bg-emerald-50";
+      });
+      gbRenderArtikel();
+    }
+
+    function gbRenderArtikel() {
+      const list = gbArtikelData.filter(a => gbSelectedArtCat === "Semua" || a.kategori === gbSelectedArtCat);
+      const html = list.map(a => `
+        <article class="bg-white border border-emerald-200/80 rounded-2xl overflow-hidden shadow-sm hover:border-emerald-500 hover:shadow-lg transition-all flex flex-col justify-between">
+          <div>
+            <img src="${a.img}" alt="${a.judul}" class="w-full h-44 object-cover">
+            <div class="p-6">
+              <span class="inline-block bg-emerald-100 text-emerald-800 text-xs font-extrabold px-3 py-1 rounded-full mb-2.5">${a.kategori}</span>
+              <h3 class="gb-display text-lg font-bold text-emerald-950 mb-2">${a.judul}</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">${a.ringkas}</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <button onclick='gbShowModal(${JSON.stringify(a.kategori)}, ${JSON.stringify(a.judul)}, ${JSON.stringify(a.isi)})' class="text-sm font-bold text-emerald-700 hover:text-emerald-900">
+              Baca Artikel <i class="fa-solid fa-arrow-right ml-1"></i>
+            </button>
+          </div>
+        </article>
+      `).join("");
+
+      document.getElementById("gb-artikel-grid").innerHTML = html;
+      document.getElementById("gb-home-articles").innerHTML = gbArtikelData.slice(0, 3).map(a => `
+        <article class="bg-emerald-50/50 border border-emerald-200/80 rounded-2xl overflow-hidden hover:border-emerald-500 transition-all flex flex-col justify-between">
+          <div>
+            <img src="${a.img}" alt="${a.judul}" class="w-full h-44 object-cover">
+            <div class="p-6">
+              <span class="inline-block bg-emerald-100 text-emerald-800 text-xs font-extrabold px-3 py-1 rounded-full mb-2.5">${a.kategori}</span>
+              <h3 class="gb-display text-lg font-bold text-emerald-950 mb-2">${a.judul}</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">${a.ringkas}</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <button onclick='gbShowModal(${JSON.stringify(a.kategori)}, ${JSON.stringify(a.judul)}, ${JSON.stringify(a.isi)})' class="text-sm font-bold text-emerald-700 hover:text-emerald-900">
+              Baca Selengkapnya <i class="fa-solid fa-arrow-right ml-1"></i>
+            </button>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    function gbShowModal(badge, title, htmlContent) {
+      document.getElementById("gb-modal-badge").textContent = badge;
+      document.getElementById("gb-modal-title").textContent = title;
+      document.getElementById("gb-modal-content").innerHTML = htmlContent;
+      document.getElementById("gb-modal").classList.remove("hidden");
+    }
+
+    function gbCloseModal() {
+      document.getElementById("gb-modal").classList.add("hidden");
+    }
+
+    function gbSendMessage(e) {
+      e.preventDefault();
+      document.getElementById("gb-contact-success").classList.remove("hidden");
+      e.target.reset();
+    }
+
+    gbRenderMateri();
+    gbRenderArtikel();
+  </script>
+</div>
